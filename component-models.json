@@ -214,5 +214,30 @@
         "valueType": "string"
       }
     ]
+  },
+  {
+    "id": "table",
+    "fields": [
+      {
+        "component": "container",
+        "name": "rows",
+        "label": "Rows",
+        "multi": true,
+        "fields": [
+          {
+            "component": "text",
+            "valueType": "string",
+            "name": "name",
+            "label": "Name"
+          },
+          {
+            "component": "text",
+            "valueType": "string",
+            "name": "value",
+            "label": "Value"
+          }
+        ]
+      }
+    ]
   }
 ]
